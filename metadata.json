@@ -1,0 +1,8 @@
+{
+  "name": "Library Fine and Due Date Calculator",
+  "description": "A full-stack library management project built with React, TypeScript, Python FastAPI and SQLite.",
+  "version": "1.0.0",
+  "frontend": "React + TypeScript + Vite",
+  "backend": "Python FastAPI",
+  "database": "SQLite"
+}

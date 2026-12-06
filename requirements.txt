@@ -1,0 +1,2 @@
+# Root-level convenience file for Python backend installation.
+-r backend/requirements.txt
