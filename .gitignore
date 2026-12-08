@@ -1,24 +1,21 @@
-<<<<<<< HEAD
-node_modules/
-dist/
-.venv/
-venv/
+# Python
 __pycache__/
 *.py[cod]
-*.db
-.env
-.env.local
-.DS_Store
-.vscode/
-=======
-
 .venv/
-__pycache__/
-*.pyc
+venv/
+
+# Node
 node_modules/
 dist/
+.vite/
+
+# Environment
 .env
 .env.*
 !.env.example
+
+# Database
+*.db
+
+# Logs
 *.log
->>>>>>> 5040865691c041b3a2a3e0bbf3428ed5148c77aa
