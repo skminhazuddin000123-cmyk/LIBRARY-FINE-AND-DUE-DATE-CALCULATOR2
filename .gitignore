@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules/
 dist/
 .venv/
@@ -9,3 +10,15 @@ __pycache__/
 .env.local
 .DS_Store
 .vscode/
+=======
+
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+>>>>>>> 5040865691c041b3a2a3e0bbf3428ed5148c77aa
